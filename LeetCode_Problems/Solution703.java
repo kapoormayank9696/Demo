@@ -4,6 +4,8 @@ import java.util.PriorityQueue;
 public class Solution703 {
 
     public static class KthLargest {
+
+        // Public Access Modifiers
         public int k;
         public PriorityQueue<Integer> pq;
 
