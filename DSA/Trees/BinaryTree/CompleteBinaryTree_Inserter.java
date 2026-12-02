@@ -36,7 +36,6 @@ public class CompleteBinaryTree_Inserter {
             temp.add(root);
 
             while(!temp.isEmpty()) {
-
                 TreeNode node = temp.poll();
 
                 if(node.left != null) {
@@ -55,9 +54,7 @@ public class CompleteBinaryTree_Inserter {
 
         // Insert Function
         public int insert(int val) {
-
             TreeNode node = new TreeNode(val);
-
             TreeNode parent = q.peek();
 
             if(parent.left == null) {
@@ -81,7 +78,6 @@ public class CompleteBinaryTree_Inserter {
 
     // Main function
     public static void main(String[] args) {
-
         TreeNode root = new TreeNode(1);
 
         root.left = new TreeNode(2);
