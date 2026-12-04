@@ -1,4 +1,4 @@
-// LeetCode Problem 998: Maximum Binary Tree II
+// LeetCode Problem 998 : Maximum Binary Tree II
 public class Solution998 {
     
     // TreeNode class for the binary tree
