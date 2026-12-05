@@ -1,4 +1,4 @@
-// LeetCode Problem 1448: Count Good Nodes in Binary Tree
+// LeetCode Problem 1448 : Count Good Nodes in Binary Tree
 
 public class Solution1448 {
 
