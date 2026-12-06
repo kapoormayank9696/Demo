@@ -1,4 +1,4 @@
-// LeetCode Problem 1022: Sum of Root To Leaf Binary Numbers
+// LeetCode Problem 1022 : Sum of Root To Leaf Binary Numbers
 
 public class Solution1022 {
     
