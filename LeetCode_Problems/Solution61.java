@@ -1,4 +1,4 @@
-// LeetCode Problem 61: Rotate List
+// LeetCode Problem 61 : Rotate List
 public class Solution61 {
 
     // Linked List Class
