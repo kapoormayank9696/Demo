@@ -1,7 +1,6 @@
 // Triangle Algorithm Implementation In Java
 
 import java.util.List;
-
 public class Triangle {
 
     // Function to calculate the minimum path sum in a triangle
