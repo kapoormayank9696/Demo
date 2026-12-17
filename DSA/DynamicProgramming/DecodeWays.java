@@ -16,6 +16,7 @@ public class DecodeWays {
                 dp[i] = dp[i] + dp[i-2];
             }
         }
+        
         return dp[n];
     }
 
