@@ -24,7 +24,6 @@ public class DecodeWays {
     public static void main(String[] args) {
         String s = "226";
         System.out.println("String s: "+s);
-
         System.out.println("Decode Ways: "+numDecodings(s));
     }
 }
