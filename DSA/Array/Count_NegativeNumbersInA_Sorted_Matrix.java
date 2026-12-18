@@ -30,8 +30,6 @@ public class Count_NegativeNumbersInA_Sorted_Matrix {
             }
             System.out.print("\n");
         }
-
-
         System.out.println("\nCount Number of negative numbers from Grid (2d Matrix): "+countNegatives(grid));
     }
 }
