@@ -1,5 +1,4 @@
 // LeetCode Problem 3285 : Find Indices of Stable Mountains
-
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
