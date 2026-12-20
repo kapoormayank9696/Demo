@@ -1,4 +1,4 @@
-// Intersection of Two Arrays II
+// LeetCode Problem 350 : Intersection of Two Arrays II
 
 import java.util.Arrays;
 public class Solution350 {
