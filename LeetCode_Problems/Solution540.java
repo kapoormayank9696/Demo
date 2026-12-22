@@ -2,6 +2,7 @@
 
 import java.util.Arrays;
 public class Solution540 {
+    
     // Single Non Duplicate Function
     public static int singleNonDuplicate(int[] nums) {
         int k = 0;
