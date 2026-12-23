@@ -1,5 +1,5 @@
 // Matrix Diagonal Sum Algorithm Implementation In Java
-public class MatrixDiagonal_Sum {
+public class Solution1572 {
 
     // Matrix Diagonal Sum Function
     public static int diagonalSum(int[][] mat) {
