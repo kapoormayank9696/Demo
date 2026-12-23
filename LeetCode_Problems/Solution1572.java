@@ -1,4 +1,4 @@
-// Matrix Diagonal Sum Algorithm Implementation In Java
+// LettCode Problem 1572 : Matrix Diagonal Sum
 public class Solution1572 {
 
     // Matrix Diagonal Sum Function
