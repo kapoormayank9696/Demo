@@ -1,4 +1,4 @@
-// Transpose Matrix
+// LeetCode Problem 867 : Transpose Matrix
 public class Solution867 {
     
     // Transpose Matrix Function
