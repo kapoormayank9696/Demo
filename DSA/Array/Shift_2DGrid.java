@@ -5,7 +5,7 @@ import java.util.List;
 public class Shift_2DGrid {
 
     // Shift Grid Function
-    public List<List<Integer>> shiftGrid(int[][] grid, int k) {
+    public static List<List<Integer>> shiftGrid(int[][] grid, int k) {
         int m = grid.length;
         int n = grid[0].length;
         List<List<Integer>> result = new ArrayList<>();
@@ -51,13 +51,9 @@ public class Shift_2DGrid {
             }
             System.out.print("\n");
         }
+        int k = 1;
 
-        System.out.println("After Shifted Array Elements: ");
-        for(int[] nums : grid) {
-            for(int num : nums) {
-                System.out.print(num+" ");
-            }
-            System.out.print("\n");
-        }
+        List<List<Integer>> result = shiftGrid(grid,k);
+        System.out.println("\nAfter Shifted Array Elements: "+result);
     }
 }
