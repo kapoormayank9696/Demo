@@ -8,11 +8,14 @@ public class Shift_2DGrid {
     public static List<List<Integer>> shiftGrid(int[][] grid, int k) {
         int m = grid.length;
         int n = grid[0].length;
+
         List<List<Integer>> result = new ArrayList<>();
         while(k > 0) {
             int last = grid[m-1][n-1];
+
             for(int i=m-1; i>=0; i--) {
                 for(int j=n-1; j>=0; j--) {
+
                     if(i ==0 && j==0) {
                         grid[i][j] = last;
                     } else if(j == 0) {
@@ -33,6 +36,7 @@ public class Shift_2DGrid {
             }
             result.add(list);
         }
+        
         return result;
     }
 
