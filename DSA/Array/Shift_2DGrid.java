@@ -1,5 +1,4 @@
 // Shift 2D Grid Algorithm Implementation In Java
-
 import java.util.ArrayList;
 import java.util.List;
 public class Shift_2DGrid {
@@ -18,7 +17,8 @@ public class Shift_2DGrid {
 
                     if(i ==0 && j==0) {
                         grid[i][j] = last;
-                    } else if(j == 0) {
+                    } 
+                    else if(j == 0) {
                         grid[i][j] = grid[i-1][n-1];
                     }
                     else {
