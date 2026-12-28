@@ -1,4 +1,4 @@
-// Diagonal Traverse
+// LeetCode Problem 498 : Diagonal Traverse
 
 import java.util.Arrays;
 public class Solution498 {
