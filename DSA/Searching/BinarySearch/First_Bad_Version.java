@@ -1,5 +1,6 @@
 // First Bad Version Algorithm Implementation In Java
 public class First_Bad_Version {
+    
     // Version Control API
     public static int firstBad = 4;
 
