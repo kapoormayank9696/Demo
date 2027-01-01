@@ -3,10 +3,12 @@ public class Kth_MissingPositiveNumber {
     
     // Find Kth Positive Function
     public static int findKthPositive(int[] arr, int k) {
+        
         for(int num : arr) {
             if(num <= k) k++;
             else break;
         }
+
         return k;
     }
 
